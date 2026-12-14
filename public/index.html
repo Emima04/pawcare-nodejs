@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PawCare | Find Your Best Friend</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fbf9ff;color:#25213b;font-family:'DM Sans',sans-serif}
+nav{height:82px;display:flex;align-items:center;justify-content:space-between;padding:0 8%;background:white}
+.logo{font-size:25px;font-weight:800;color:#7554d8}.logo span{color:#ff9b75}
+.links{display:flex;gap:32px;color:#68647b;font-weight:600}.links a{text-decoration:none;color:inherit}
+.btn{background:#7959db;color:white;padding:13px 23px;border-radius:12px;text-decoration:none;font-weight:700;border:0;cursor:pointer}
+.hero{margin:36px auto;max-width:1160px;min-height:390px;border-radius:28px;background:linear-gradient(105deg,#eee8ff,#fce9e6);display:flex;align-items:center;padding:55px;overflow:hidden}
+.hero-text{max-width:510px}.tag{color:#7959db;font-weight:800;letter-spacing:1.5px;font-size:12px}
+h1{font-family:'Plus Jakarta Sans';font-size:47px;line-height:1.15;margin:15px 0;color:#30264e}
+.hero p{font-size:16px;color:#6f6980;line-height:1.8;margin-bottom:27px}
+.hero img{width:48%;height:300px;object-fit:cover;border-radius:24px;margin-left:auto}
+section{max-width:1160px;margin:55px auto;padding:0 10px}
+.heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:25px}
+h2{font-family:'Plus Jakarta Sans';font-size:27px;margin:0}
+.heading p{color:#88839a;margin:7px 0}
+.categories{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.category{background:white;border:1px solid #eeeaf5;border-radius:18px;padding:23px;display:flex;align-items:center;gap:17px;font-weight:800}
+.category b{font-size:30px;background:#f1ebff;padding:14px;border-radius:15px}
+.pets{display:grid;grid-template-columns:repeat(3,1fr);gap:23px}
+.pet{background:white;border-radius:20px;overflow:hidden;box-shadow:0 8px 30px #32245a0b}
+.pet img{width:100%;height:210px;object-fit:cover}
+.info{padding:19px}.info h3{margin:0 0 7px;font-size:19px}.muted{color:#89849a;font-size:14px}
+.info .btn{display:block;text-align:center;margin-top:16px}
+footer{text-align:center;background:#30264e;color:white;padding:32px;margin-top:70px}
+@media(max-width:750px){nav{padding:0 5%}.links{display:none}.hero{margin:18px;padding:28px;display:block}.hero img{width:100%;margin-top:25px}h1{font-size:35px}.categories,.pets{grid-template-columns:1fr}section{padding:0 18px}}
+</style>
+</head>
+<body>
+<nav><div class="logo">🐾 Paw<span>Care</span></div><div class="links"><a href="#">Home</a><a href="#pets">Find a Pet</a><a href="#about">About Us</a><a href="#contact">Contact</a></div><a class="btn" href="#pets">Adopt a Pet</a></nav>
+<div class="hero">
+<div class="hero-text"><div class="tag">A LITTLE LOVE CHANGES EVERYTHING</div><h1>Find your new best friend.</h1><p>Every pet deserves a loving home. Meet adorable companions waiting to become part of your family.</p><a class="btn" href="#pets">Explore Pets →</a></div>
+<img src="https://images.unsplash.com/photo-1450778869180-41d0601e046e?w=900" alt="Happy dog with its owner">
+</div>
+<section id="about"><div class="heading"><div><h2>Find your companion</h2><p>A perfect friend is waiting for you.</p></div></div>
+<div class="categories"><div class="category"><b>🐶</b> Dogs</div><div class="category"><b>🐱</b> Cats</div><div class="category"><b>🐾</b> All Pets</div></div></section>
+<section id="pets"><div class="heading"><div><h2>Meet our lovely pets</h2><p>Make a new friend today.</p></div></div>
+<div class="pets">
+<div class="pet"><img src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=600" alt="Golden retriever"><div class="info"><h3>Buddy 🐶</h3><div class="muted">Golden Retriever · 2 years</div><a class="btn" href="mailto:hello@pawcare.com">Meet Buddy</a></div></div>
+<div class="pet"><img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?w=600" alt="Cute cat"><div class="info"><h3>Luna 🐱</h3><div class="muted">Persian Cat · 1 year</div><a class="btn" href="mailto:hello@pawcare.com">Meet Luna</a></div></div>
+<div class="pet"><img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=600" alt="Happy puppy"><div class="info"><h3>Charlie 🐕</h3><div class="muted">Beagle · 8 months</div><a class="btn" href="mailto:hello@pawcare.com">Meet Charlie</a></div></div>
+</div></section>
+<footer id="contact">🐾 PawCare — Every Paw Deserves a Home.<br><br>Made with ❤️ for pets and people.</footer>
+</body></html>

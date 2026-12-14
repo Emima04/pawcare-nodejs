@@ -1,0 +1,27 @@
+services:
+  app:
+    build: .
+    container_name: pawcare-app
+    ports:
+      - "3000:3000"
+    environment:
+      MONGO_URL: mongodb://mongo:27017/pawcare
+    depends_on:
+      - mongo
+    networks:
+      - pawcare-network
+
+  mongo:
+    image: mongo:7
+    container_name: pawcare-mongo
+    volumes:
+      - mongo-data:/data/db
+    networks:
+      - pawcare-network
+
+networks:
+  pawcare-network:
+    driver: bridge
+
+volumes:
+  mongo-data:
